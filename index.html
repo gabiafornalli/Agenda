@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Agenda de Contatos</h1>
+        
+        <div class="card">
+            <h2>Cadastrar / Alterar Contato</h2>
+            <form id="contact-form">
+                <input type="hidden" id="contact-id">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Nome completo" required>
+                    <input type="email" id="email" placeholder="E-mail" required>
+                    <input type="tel" id="phone" placeholder="Telefone" required>
+                </div>
+                <button type="submit" id="submit-btn">Cadastrar</button>
+            </form>
+        </div>
+
+        <div class="controls-card">
+            <div class="filter-group">
+                <label for="filter">Filtrar contatos:</label>
+                <input type="text" id="filter" placeholder="Digite um nome para buscar...">
+            </div>
+            <div class="total-group">
+                <p>Total de contatos cadastrados: <strong id="total-contacts">0</strong></p>
+            </div>
+        </div>
+
+        <table id="contacts-table">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>E-mail</th>
+                    <th>Telefone</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
